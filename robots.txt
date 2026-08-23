@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akhilpoola07.github.io/portfilo/sitemap.xml

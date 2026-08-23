@@ -1,132 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Poola Akhil | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header>
-    <div class="logo">PA</div>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#services">Services</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#blog">Blog</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button id="theme-toggle" class="theme-toggle">🌙</button>
-  </header>
-
-  <!-- Home Section -->
-  <section id="home" class="hero fade-in">
-    <div class="hero-text">
-      <h1>Hi, I'm <span>POOLA AKHIL</span></h1>
-      <p>A passionate AI & Data Science student exploring software development, web technologies, and machine learning.</p>
-      <div class="buttons">
-        <a href="#services" class="btn primary">Explore My Work</a>
-        <a href="#contact" class="btn secondary">Get in Touch</a>
-        <a href="Poola_Akhil_Resume.pdf" download class="btn primary">Download Resume</a>
-      </div>
-    </div>
-    <div class="hero-img">
-      <img src="profile.jpeg" alt="Poola Akhil" />
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="fade-in">
-    <h2>About Me</h2>
-    <p>I am a 3rd-year B.Tech student in Artificial Intelligence & Data Science at Mother Theresa Institute of Engineering and Technology, with a Diploma in Electronics & Communication Engineering. My passion lies in creating software solutions using modern technologies.</p>
-    <a href="Poola_Akhil_Resume.pdf" download class="btn primary">Download Resume</a>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="fade-in">
-    <h2>Skills</h2>
-    <ul>
-      <li><strong>Languages:</strong> Python, C, Java</li>
-      <li><strong>Domains:</strong> Web Development, Machine Learning</li>
-      <li><strong>Cloud:</strong> AWS (Generative AI exposure)</li>
-      <li><strong>Soft Skills:</strong> Curiosity, Learning Mindset, Enthusiasm for Tech</li>
-    </ul>
-  </section>
-
-  <!-- Services Section -->
-  <section id="services" class="fade-in">
-    <h2>Services</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Web Development</h3>
-        <p>Building responsive and dynamic websites using modern technologies.</p>
-      </div>
-      <div class="card">
-        <h3>Machine Learning</h3>
-        <p>Creating intelligent systems with data-driven approaches.</p>
-      </div>
-      <div class="card">
-        <h3>AWS & Cloud Integration (Future)</h3>
-        <p>Planning to offer AWS integrations and cloud-native deployments.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Portfolio Section -->
-  <section id="portfolio" class="fade-in">
-    <h2>Portfolio</h2>
-    <p class="coming-soon">Projects Coming Soon 🚧</p>
-  </section>
-
-  <!-- Blog Section -->
-  <section id="blog" class="fade-in">
-    <h2>Blog / Insights</h2>
-    <p class="coming-soon">Coming Soon ✍️ — Share your thoughts, articles, or project insights here.</p>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="fade-in">
-    <h2>Contact</h2>
-    <form action="mailto:akhilreddypoola07@gmail.com" method="post" enctype="text/plain">
-      <input type="text" name="name" placeholder="Your Name" required />
-      <input type="email" name="email" placeholder="Your Email" required />
-      <textarea name="message" placeholder="Your Message" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-    <p class="email">📧 Email: <a href="mailto:akhilreddypoola07@gmail.com">akhilreddypoola07@gmail.com</a></p>
-  </section>
-
-  <footer>
-    <p>© 2025 Poola Akhil — Built with curiosity and code.</p>
-  </footer>
-
-  <script>
-    // Dark mode toggle
-    const toggleBtn = document.getElementById("theme-toggle");
-    const body = document.body;
-
-    if (localStorage.getItem("theme") === "dark") {
-      body.classList.add("dark");
-      toggleBtn.textContent = "☀️";
-    }
-
-    toggleBtn.addEventListener("click", () => {
-      body.classList.toggle("dark");
-      const isDark = body.classList.contains("dark");
-      toggleBtn.textContent = isDark ? "☀️" : "🌙";
-      localStorage.setItem("theme", isDark ? "dark" : "light");
-    });
-
-    // Fade-in animation
-    const fadeEls = document.querySelectorAll(".fade-in");
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add("visible");
-      });
-    }, { threshold: 0.2 });
-    fadeEls.forEach(el => observer.observe(el));
-  </script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta
+      name="description"
+      content="Poola Akhil portfolio: full stack developer, Python developer, Django developer, React developer, backend engineer, and AI/Data Science student."
+    />
+    <meta
+      name="keywords"
+      content="Poola Akhil, full stack developer, Python developer, Django developer, React developer, backend engineer, AI student, portfolio"
+    />
+    <meta name="author" content="Poola Akhil" />
+    <link rel="canonical" href="https://akhilpoola07.github.io/portfilo/" />
+    <meta property="og:title" content="Poola Akhil | Full Stack Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Recruiter-focused portfolio highlighting Python, Django, Flask, React, AI, machine learning, and backend projects."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://akhilpoola07.github.io/portfilo/" />
+    <meta property="og:image" content="https://avatars.githubusercontent.com/u/199388314?v=4" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Poola Akhil | Full Stack Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Software engineering portfolio for Python, Django, React, backend, and AI roles."
+    />
+    <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/199388314?v=4" />
+    <link rel="icon" href="/portfilo/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Poola Akhil",
+        "url": "https://github.com/akhilpoola07",
+        "sameAs": [
+          "https://github.com/akhilpoola07",
+          "https://www.linkedin.com/in/akhil-poola"
+        ],
+        "jobTitle": "Full Stack Developer",
+        "knowsAbout": ["Python", "Django", "Flask", "React", "Machine Learning", "REST APIs"]
+      }
+    </script>
+    <title>Poola Akhil | Full Stack Developer Portfolio</title>
+    <script type="module" crossorigin src="/portfilo/assets/index-DOADq6iC.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfilo/assets/index-iZioN2_t.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>
